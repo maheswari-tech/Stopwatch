@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Stopwatch</title>
+<link rel="stylesheet" href="index.css">
+</head>
+<body>
+
+<div class="container">
+    <h1>Stopwatch</h1>
+
+    <div class="timer-circle">
+        <svg class="progress-ring" width="220" height="220">
+            <circle class="ring" cx="110" cy="110" r="100"></circle>
+        </svg>
+        <div class="time-display" id="time">00:00.00</div>
+    </div>
+
+    <div class="controls">
+        <button id="reset">⟳</button>
+        <button id="startStop">▶</button>
+        <button id="lap">⏱</button>
+    </div>
+
+    <ul id="laps"></ul>
+</div>
+
+<script src="index.js"></script>
+</body>
+</html>
